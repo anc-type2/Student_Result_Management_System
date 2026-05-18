@@ -4,6 +4,7 @@ import cors from "cors"
 import mongoose from "mongoose";
 import trainerRouter from "./Routes/TrainerRouter.js";
 import tradeRouter from "./Routes/TradeRouter.js";
+import markRouter from "./Routes/MarkRouter.js";
 
 const app= express();
 app.use(express.json());
@@ -28,3 +29,4 @@ mongoose
 
 app.use("/api",trainerRouter);
 app.use("/api",tradeRouter);
+app.use("/api",markRouter);

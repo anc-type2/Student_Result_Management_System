@@ -9,7 +9,7 @@ const markSchema = new mongoose.Schema({
     },
         Trainee_Id: {
         type: mongoose.Schema.Types.ObjectId,
-        required: true,
+        ref: "Trainer",
 
     },
         Trade: {
@@ -36,6 +36,10 @@ const markSchema = new mongoose.Schema({
         type:Number,
         required: true
       
+    },
+    Decision: {
+        type: String,
+        required: true
     }
 })
 

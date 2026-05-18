@@ -18,3 +18,20 @@ export const createTrade = async (req,res) => {
     }
 
 }
+
+
+export const getTrade = async (req,res) => {
+    try {
+          const tradeData = await Trade.find();
+          if (!tradeData || tradeData.length === 0) {
+            return res.status(404).json({message:"Trainnes not Found"})
+          }
+          res.status(201).json({message: "Trainee Retrived Successfully !!",tradeData})
+    } catch (error) {
+        res.status(500).json({message: "Internal Server Error", error})
+
+    }
+  
+
+
+}

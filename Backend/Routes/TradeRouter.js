@@ -1,9 +1,10 @@
 import express from "express"
-import { createTrade } from "../Controller/TradeController.js";
+import { createTrade, getTrade } from "../Controller/TradeController.js";
 
 const tradeRouter = express.Router();
 
 tradeRouter.post("/trade",createTrade);
+tradeRouter.get("/gettrade",getTrade)
 
 
 export default tradeRouter;

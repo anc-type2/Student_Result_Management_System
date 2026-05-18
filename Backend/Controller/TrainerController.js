@@ -27,31 +27,6 @@ export const createTrainer = async (req,res) => {
 }
 
 }
-// export const createTrainer = async (req, res) => {
-//   try {
-//     console.log("BODY:", req.body);
-
-//     const trainer = new Trainer(req.body);
-
-//     console.log("BEFORE SAVE");
-
-//     const saved = await trainer.save();
-
-//     console.log("AFTER SAVE");
-
-//     return res.status(201).json(saved);
-
-//   } catch (error) {
-//     console.log("🔥 ERROR NAME:", error.name);
-//     console.log("🔥 ERROR MESSAGE:", error.message);
-//     console.log("🔥 FULL ERROR:", error);
-
-//     return res.status(500).json({
-//       message: error.message,
-//       name: error.name
-//     });
-//   }
-// };
 
 
 export const getTrainee = async (req,res) => {

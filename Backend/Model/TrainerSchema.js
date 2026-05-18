@@ -4,7 +4,8 @@ import mongoose, { Types } from "mongoose";
 const trainerSchema = new mongoose.Schema({
     Trainee_Id: {
         type: Number,
-        required: true
+        required: true,
+        unique: true
       
     },
         FirstNames: {
